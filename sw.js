@@ -1,5 +1,5 @@
 // Service Worker for Burnout Test
-const CACHE_NAME = 'burnout-test-v2';
+const CACHE_NAME = 'burnout-test-v3';
 const urlsToCache = [
   '/burnout-test/',
   '/burnout-test/index.html',
